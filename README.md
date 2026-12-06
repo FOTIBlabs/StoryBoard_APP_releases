@@ -1,4 +1,4 @@
-# 게임 스토리보드 배포
+# 기획 스토리보드 배포
 
 - **내려받기 페이지** (열면 최신 버전을 바로 내려받음, GitHub Pages): https://fotiblabs.github.io/StoryBoard_APP_releases/
 - 최신 파일 직접 링크 (파일 이름 `StoryBoard.apk`): https://github.com/FOTIBlabs/StoryBoard_APP_releases/releases/latest/download/StoryBoard.apk
