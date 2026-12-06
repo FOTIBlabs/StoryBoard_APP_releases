@@ -53,6 +53,7 @@
 <script>
 (async () => {
   const ver = document.getElementById('ver'), btn = document.getElementById('btn');
+  const FIRST = 'https://github.com/FOTIBlabs/StoryBoard_APP_releases/raw/main/StoryBoard.apk';
   try {
     const r = await fetch('https://api.github.com/repos/FOTIBlabs/StoryBoard_APP_releases/releases/latest',
                           { headers: { Accept: 'application/vnd.github+json' } });
@@ -69,7 +70,9 @@
     const m = (rel.body || '').match(/SHA-256:\s*([0-9a-f]{64})/);
     if (m) document.getElementById('sha').textContent = ' · SHA-256 ' + m[1];
   } catch (e) {
-    ver.textContent = '최신 버전 정보를 못 불러왔어요. 아래 버튼으로 받아 주세요.';
+    // 아직 Releases가 없으면(첫 배포) 저장소에 올려 둔 파일로
+    btn.href = FIRST;
+    ver.textContent = '버전 1.0.0';
   }
   btn.removeAttribute('aria-disabled');
   // 페이지를 열면 바로 내려받기 시작
